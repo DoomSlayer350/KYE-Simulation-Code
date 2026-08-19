@@ -62,6 +62,9 @@ struct FS_damage_info
 /**
  * 
  */
+
+class UInputAction;
+
 UCLASS()
 class KYE_SIM_PROTOTYPE_2_API UPDS_attack : public UPrimaryDataAsset
 {
@@ -70,7 +73,7 @@ class KYE_SIM_PROTOTYPE_2_API UPDS_attack : public UPrimaryDataAsset
 public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "attack_data")
-	TMap<FName, UAnimMontage*> possible_chain_attacks;
+	TMap<UInputAction*, UAnimMontage*> possible_chain_attacks;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	UAnimMontage* attack_anim_montage;
