@@ -88,7 +88,13 @@ public:
 	FS_damage_info damage_info;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "AI")
-	float AI_threshold = 0.0f;
+	double AI_threshold = 0.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "AI")
+	double TrackingRightRotationRate = 2.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "AI")
+	double TrackingLeftRotationRate = 2.0f;
 
 };
 
