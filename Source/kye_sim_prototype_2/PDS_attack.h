@@ -57,6 +57,9 @@ struct FS_damage_info
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	bool should_force_interrupt = false;
 
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	USoundCue* AttackHitSound;
+
 };
 
 /**
