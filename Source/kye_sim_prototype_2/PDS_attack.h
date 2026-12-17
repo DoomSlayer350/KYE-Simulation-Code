@@ -60,6 +60,20 @@ struct FS_damage_info
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	USoundCue* AttackHitSound;
 
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Posture")
+	float PostureDamageGivenOnBlock = 0.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Posture")
+	float PostureDamageGivenOnParry = 0.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Posture")
+	float PostureDamageTakenOnBlock = 0.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Posture")
+	float PostureDamageTakenOnParry = 0.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Posture")
+	float PostureGainOnPerfectDodge = 0.0f;
 };
 
 /**
